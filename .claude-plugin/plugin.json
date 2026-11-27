@@ -1,0 +1,10 @@
+{
+  "name": "zappy",
+  "displayName": "Zappy",
+  "version": "1.0.0",
+  "description": "Use the WhatsApp numbers linked to your Zappy account from Claude: list your numbers, search the stored message history and send a message after you confirm it.",
+  "author": { "name": "Firmo Tecnologia", "url": "https://zappy.api.br" },
+  "homepage": "https://zappy.api.br/docs/mcp",
+  "license": "MIT",
+  "keywords": ["whatsapp", "messages", "messaging", "zappy"]
+}

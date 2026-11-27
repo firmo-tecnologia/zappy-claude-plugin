@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "zappy": {
+      "type": "http",
+      "url": "https://zappy.api.br/v1/mcp",
+      "oauth": {
+        "clientId": "zappy-mcp",
+        "callbackPort": 18745
+      }
+    }
+  }
+}

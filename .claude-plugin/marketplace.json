@@ -1,0 +1,15 @@
+{
+  "name": "zappy",
+  "owner": {
+    "name": "Firmo Tecnologia",
+    "url": "https://zappy.api.br"
+  },
+  "description": "Zappy plugin for Claude: use your WhatsApp numbers from Claude.",
+  "plugins": [
+    {
+      "name": "zappy",
+      "source": "./",
+      "description": "Use the WhatsApp numbers linked to your Zappy account from Claude: list your numbers, search the stored message history and send a message after you confirm it."
+    }
+  ]
+}
